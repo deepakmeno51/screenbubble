@@ -1,0 +1,6 @@
+PyQt5>=5.15
+opencv-python-headless>=4.8
+numpy
+python-xlib>=0.33
+pynput>=1.7
+imageio-ffmpeg>=0.4.9
